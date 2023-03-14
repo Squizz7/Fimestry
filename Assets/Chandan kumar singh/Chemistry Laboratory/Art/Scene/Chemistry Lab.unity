@@ -247,68 +247,6 @@ Transform:
   m_Father: {fileID: 0}
   m_RootOrder: 0
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
---- !u!1001 &311607429
-PrefabInstance:
-  m_ObjectHideFlags: 0
-  serializedVersion: 2
-  m_Modification:
-    m_TransformParent: {fileID: 1880384040}
-    m_Modifications:
-    - target: {fileID: 1716059393715548, guid: 629eb4f016ea8fd47bfaca990e30d710, type: 3}
-      propertyPath: m_Name
-      value: BunsenBurner
-      objectReference: {fileID: 0}
-    - target: {fileID: 4275074572463084, guid: 629eb4f016ea8fd47bfaca990e30d710, type: 3}
-      propertyPath: m_RootOrder
-      value: 3
-      objectReference: {fileID: 0}
-    - target: {fileID: 4275074572463084, guid: 629eb4f016ea8fd47bfaca990e30d710, type: 3}
-      propertyPath: m_LocalPosition.x
-      value: -0
-      objectReference: {fileID: 0}
-    - target: {fileID: 4275074572463084, guid: 629eb4f016ea8fd47bfaca990e30d710, type: 3}
-      propertyPath: m_LocalPosition.y
-      value: 0
-      objectReference: {fileID: 0}
-    - target: {fileID: 4275074572463084, guid: 629eb4f016ea8fd47bfaca990e30d710, type: 3}
-      propertyPath: m_LocalPosition.z
-      value: 0
-      objectReference: {fileID: 0}
-    - target: {fileID: 4275074572463084, guid: 629eb4f016ea8fd47bfaca990e30d710, type: 3}
-      propertyPath: m_LocalRotation.w
-      value: 1
-      objectReference: {fileID: 0}
-    - target: {fileID: 4275074572463084, guid: 629eb4f016ea8fd47bfaca990e30d710, type: 3}
-      propertyPath: m_LocalRotation.x
-      value: 0
-      objectReference: {fileID: 0}
-    - target: {fileID: 4275074572463084, guid: 629eb4f016ea8fd47bfaca990e30d710, type: 3}
-      propertyPath: m_LocalRotation.y
-      value: -0
-      objectReference: {fileID: 0}
-    - target: {fileID: 4275074572463084, guid: 629eb4f016ea8fd47bfaca990e30d710, type: 3}
-      propertyPath: m_LocalRotation.z
-      value: -0
-      objectReference: {fileID: 0}
-    - target: {fileID: 4275074572463084, guid: 629eb4f016ea8fd47bfaca990e30d710, type: 3}
-      propertyPath: m_LocalEulerAnglesHint.x
-      value: 0
-      objectReference: {fileID: 0}
-    - target: {fileID: 4275074572463084, guid: 629eb4f016ea8fd47bfaca990e30d710, type: 3}
-      propertyPath: m_LocalEulerAnglesHint.y
-      value: 0
-      objectReference: {fileID: 0}
-    - target: {fileID: 4275074572463084, guid: 629eb4f016ea8fd47bfaca990e30d710, type: 3}
-      propertyPath: m_LocalEulerAnglesHint.z
-      value: 0
-      objectReference: {fileID: 0}
-    m_RemovedComponents: []
-  m_SourcePrefab: {fileID: 100100000, guid: 629eb4f016ea8fd47bfaca990e30d710, type: 3}
---- !u!4 &311607430 stripped
-Transform:
-  m_CorrespondingSourceObject: {fileID: 4275074572463084, guid: 629eb4f016ea8fd47bfaca990e30d710, type: 3}
-  m_PrefabInstance: {fileID: 311607429}
-  m_PrefabAsset: {fileID: 0}
 --- !u!1 &495959671
 GameObject:
   m_ObjectHideFlags: 0
@@ -2612,7 +2550,6 @@ Transform:
   - {fileID: 1883256061}
   - {fileID: 637761030}
   - {fileID: 495959672}
-  - {fileID: 311607430}
   m_Father: {fileID: 42632173}
   m_RootOrder: 0
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
@@ -2671,12 +2608,12 @@ MonoBehaviour:
       m_Name: Position
       m_Type: 0
       m_ExpectedControlType: Vector3
-      m_Id: 
+      m_Id: 325fa5ca-fea8-423c-94df-cf76d1eadbc1
       m_Processors: 
       m_Interactions: 
       m_SingletonActionBindings:
       - m_Name: 
-        m_Id: 
+        m_Id: 2294578d-79dc-4df0-a9c6-05067ba68d99
         m_Path: <XRHMD>/centerEyePosition
         m_Interactions: 
         m_Processors: 
@@ -2699,12 +2636,12 @@ MonoBehaviour:
       m_Name: Rotation
       m_Type: 0
       m_ExpectedControlType: Quaternion
-      m_Id: 
+      m_Id: 82c47699-cdbb-4daf-b6ef-2725d2fbc405
       m_Processors: 
       m_Interactions: 
       m_SingletonActionBindings:
       - m_Name: 
-        m_Id: 
+        m_Id: df2b1616-ff32-4f84-b3ee-1565dc39b415
         m_Path: <XRHMD>/centerEyeRotation
         m_Interactions: 
         m_Processors: 
@@ -2727,7 +2664,7 @@ MonoBehaviour:
       m_Name: 
       m_Type: 0
       m_ExpectedControlType: 
-      m_Id: 
+      m_Id: 9349239a-be8e-4462-81c0-a8a00cf26c21
       m_Processors: 
       m_Interactions: 
       m_SingletonActionBindings: []
