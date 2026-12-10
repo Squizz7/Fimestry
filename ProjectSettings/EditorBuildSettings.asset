@@ -6,8 +6,25 @@ EditorBuildSettings:
   serializedVersion: 2
   m_Scenes:
   - enabled: 1
+    path: Assets/MisPracticas/MenuPrincipal.unity
+    guid: 0453b07ae5c3533499e0a4a597db8f65
+  - enabled: 1
+    path: Assets/MisPracticas/Controles.unity
+    guid: 3655aea962f8f6941abfba0299e13d0d
+  - enabled: 1
+    path: Assets/MisPracticas/MisPracticas.unity
+    guid: da13f7529e48ae1459578d2d57b88761
+  - enabled: 1
     path: Assets/Chandan kumar singh/Chemistry Laboratory/Art/Scene/Chemistry Lab.unity
     guid: 9f4a082bb238eb949a98bd79bc697072
+  - enabled: 1
+    path: Assets/MisPracticas/Chemistry lab 1.unity
+    guid: bd199bad2b7a664479c78704fef99d0d
+  - enabled: 1
+    path: "Assets/MisPracticas/Pr\xE1ctica 3.unity"
+    guid: 827780e71d7cc9543be23d43bb4f128d
   m_configObjects:
     Unity.XR.Oculus.Settings: {fileID: 11400000, guid: b45d5383b3f98b249a8dc48fd96b3d80, type: 2}
     com.unity.xr.management.loader_settings: {fileID: 11400000, guid: 1d7111d7f287fae4fa22a23e50438e7a, type: 2}
+    com.unity.xr.openxr.settings4: {fileID: 11400000, guid: 8a419adac18160d4396382560e5874b7, type: 2}
+  m_UseUCBPForAssetBundles: 0
